@@ -10,3 +10,10 @@
 - [Testing Strategy](Testing-Strategy)
 - [Adding a New Module](Adding-a-New-Module)
 - [Current Status and Gaps](Current-Status-and-Gaps)
+
+**Project guide**
+- [Guide Overview](Guide-Overview)
+- [Public API](Guide-Public-API)
+- [BFF](Guide-BFF)
+- [Cross-Cutting Concerns](Guide-Cross-Cutting-Concerns)
+- [Checklists and Anti-Patterns](Guide-Checklists-and-Anti-Patterns)

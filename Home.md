@@ -16,6 +16,16 @@ A reference e-commerce application in **Go**, **Fiber v3**, **GORM** and **Postg
 | [Adding a New Module](Adding-a-New-Module) | Step-by-step recipe |
 | [Current Status and Gaps](Current-Status-and-Gaps) | Honest list of what is and is not finished |
 
+## Project guide: building Go APIs
+
+| Page | What it covers |
+| --- | --- |
+| [Guide Overview](Guide-Overview) | Public API vs BFF, the shared workflow and the rules that never change |
+| [Guide: Public API](Guide-Public-API) | Contract design, status codes, ownership, concurrency, plus a worked `wishlist` module |
+| [Guide: BFF](Guide-BFF) | Composing upstream services per screen, required vs optional calls, plus a worked `storefront` module |
+| [Guide: Cross-Cutting Concerns](Guide-Cross-Cutting-Concerns) | Config, auth, validation, errors, timeouts, idempotency, observability, shutdown |
+| [Guide: Checklists and Anti-Patterns](Guide-Checklists-and-Anti-Patterns) | Review checklists and common mistakes |
+
 ## Quick facts
 
 - One Go module, one process, one binary. Modules are packages, not microservices.
